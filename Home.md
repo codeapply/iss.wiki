@@ -1,13 +1,13 @@
 Welcome to the iss wiki!
 
-To run it once pulled/downloaded:
-
-1. Download and install node.js 
-2. In CLI(cmd/bash) execute command: 
+To run it:
+1. Download or pull iss repo using git client
+2. Download and install node.js 
+3. In CLI(cmd/bash) execute command: 
 node server.js
-3. Go to http://localhost:8080/Apps/iss/
+4. Go to http://localhost:8080/Apps/iss/
 
-To bulid locally:
+To build locally:
 
 1. Cd to /workspace/iss/
 2. Download and extract Cesiumjs 
